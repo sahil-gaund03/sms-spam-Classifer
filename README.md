@@ -1,4 +1,4 @@
-#SMS Spam Detection
+<h1> SMS Spam Detection </h1>
 SMS Spam Detection using Machine Learning
 This project implements a binary classification model to detect whether a text message is Spam or Ham (legitimate). It utilizes Natural Language Processing (NLP) techniques and Machine Learning algorithms to analyze message content and predict its category.
 
